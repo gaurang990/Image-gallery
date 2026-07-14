@@ -57,15 +57,6 @@ index.html
 
 in your web browser.
 
-## 📸 Screenshots
-
-Add screenshots of your project here:
-
-```
-screenshots/
-├── home-page.png
-├── gallery-view.png
-└── responsive-view.png
 ```
 
 ## 🎯 Project Purpose
